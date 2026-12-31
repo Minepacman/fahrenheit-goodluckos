@@ -1,0 +1,14 @@
+# Never commit game data or anything built from it
+datos/
+data/
+*.bin
+*.fpk
+*.fps
+*.btc
+*.dds
+*.wav
+*.raw
+*.log
+log.txt
+resultados.txt
+.DS_Store
